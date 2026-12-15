@@ -196,6 +196,7 @@ function unitPage(n,focus){
     box.appendChild(ta);
     var qn=App.questions().filter(function(q){return q.u===n&&q.t===t.n}).length;
     box.appendChild(h('div',{class:'row'},
+      App.hasNote(n,t.n)?h('a',{class:'btn sm ok',href:'#/learn/'+n+'/'+t.n},'📖 Read concept'):null,
       h('button',{class:'btn sm primary',disabled:!qn,onclick:function(){App.practice(App.pick({topics:[{u:n,t:t.n}],n:15}),'Topic: '+t.name)}},'Practice ('+qn+' Q)'),
       ts.answered?h('span',{class:'muted small'},'Answered '+ts.answered+' · accuracy '+Math.round(ts.acc*100)+'%'):h('span',{class:'muted small'},'Not attempted yet'),
       st.rev?h('span',{class:'muted small'},'Revised '+App.fmtShort(st.rev)):null));

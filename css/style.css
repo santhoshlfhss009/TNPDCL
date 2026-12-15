@@ -92,3 +92,5 @@ h3.sec{margin:22px 0 8px}
 @media(max-width:820px){.run-grid{grid-template-columns:1fr}.pal{position:static;order:-1}.palgrid{grid-template-columns:repeat(10,1fr)}.two{grid-template-columns:1fr}.urow{grid-template-columns:1fr 70px 46px}.urow .ubar,.urow .ut{display:none}.hero{flex-direction:column;align-items:flex-start}.run-top{top:52px}}
 @media(max-width:520px){h1{font-size:1.5rem}.card{padding:13px}.brand span:last-child small{display:none}main{padding:12px 10px 30px}}
 @media print{.top,.foot,.filters,.btn,.nav-row{display:none!important}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+
+.lead{font-size:1.05rem;margin:0}.card ol{padding-left:1.3rem}
