@@ -1,0 +1,10 @@
+{
+  "name": "tnpsc-ae-hub",
+  "version": "3.0.0",
+  "description": "TNPSC AE (Electrical) study hub - static frontend plus a small Express API for cloud progress sync",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "pg": "^8.11.5" },
+  "license": "MIT"
+}

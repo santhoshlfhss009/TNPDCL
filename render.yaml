@@ -1,0 +1,14 @@
+# Render Blueprint: New + > Blueprint > pick this GitHub repo
+services:
+  - type: web
+    name: tnpsc-ae-hub
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: SYNC_PIN
+        sync: false        # you type it in the Render dashboard; it is your private sync password
+      - key: DATABASE_URL
+        sync: false        # optional: a free Postgres URL (Neon/Supabase/Render) so progress survives restarts
