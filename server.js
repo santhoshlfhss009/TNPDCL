@@ -67,7 +67,7 @@ app.put('/api/state', async (req, res) => {
 const opts = { maxAge: '1h', etag: true };
 ['css', 'data', 'js'].forEach(d => app.use('/' + d, express.static(path.join(__dirname, d), opts)));
 app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
-app.get('/index.html', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
+['index', 'hub', 'tests', 'exam', 'notes'].forEach(n => app.get('/' + n + '.html', (req, res) => res.sendFile(path.join(__dirname, n + '.html'))));
 app.use((req, res) => res.status(404).type('text').send('Not found'));
 
 initStore().then(() => app.listen(PORT, () => console.log('TNPSC AE Hub listening on ' + PORT + (SYNC_PIN ? ' (sync on)' : ' (sync OFF: set SYNC_PIN)')))).catch(e => { console.error('Store init failed', e); process.exit(1); });

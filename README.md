@@ -22,3 +22,17 @@ The 90-day plan starts on Fri 25 Dec 2026. Settings → *Study plan schedule* le
 ## API
 - `GET /api/health`
 - `GET /api/state` and `PUT /api/state` (header `x-sync-pin`)
+
+## Pages (test-series layout)
+
+| Page | What it is |
+|---|---|
+| `index.html` | Landing page: exams, how the series grows, features, study plan, my attempts |
+| `tests.html` | Chapter, subject, combined and full-mock tests (Technical and General Studies) |
+| `exam.html` | Exam-style runner (timer, palette, mark for review, Answer not known), results and solutions |
+| `notes.html` | Flip-through notebooks per unit, English and Tamil, reading progress saved |
+| `hub.html` | The earlier study hub: 90-day plan, question bank, one-mark Q&A, analysis, settings and cloud sync |
+
+Tests are generated from the question bank in the browser, so adding questions adds tests automatically.
+Attempts are stored in the same browser storage as the hub, so hub analysis and Settings sync include them.
+Upload every file, including all of `css/`, `data/` and `js/`, then hard-refresh with Ctrl+Shift+R.
